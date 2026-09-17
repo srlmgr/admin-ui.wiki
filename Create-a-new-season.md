@@ -28,6 +28,10 @@ The basic unit for settings is a race. You assign different policies that are ap
 
 Skip results and handling for team standings are handled by the season settings.
 
-**Hint:** Avoid modifying point systems that are uses by multiple seasons or races. 
+**Hint:** Avoid modifying point systems that are used by multiple seasons or races. 
 
-
+## Season
+Notable settings
+- Teams supported means: drivers can build a team. The "Top N Team Entries" point results build the team result for one event. 
+- Team based: Enable this if this season is based on team results rather than driver results, for example: when multiple drivers share the same car during races. VRGES is such an series.
+- Multiclass: enable it if you want to support multiple car classes and want separate standings for each class. 
