@@ -1,4 +1,4 @@
 Welcome to the admin-ui wiki!
 
 Checklists
-- [create a new season](create_new_season)
+- [create a new season](Create-a-new-season)
